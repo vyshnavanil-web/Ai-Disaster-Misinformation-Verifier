@@ -1,0 +1,9 @@
+pandas
+numpy==1.26.4
+scikit-learn==1.8.0
+nltk==3.9.1
+joblib==1.4.2
+streamlit==1.46.1
+opencv-python
+tensorflow
+Pillow
